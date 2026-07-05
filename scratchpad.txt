@@ -1,0 +1,17 @@
+# Common Beginner Mistakes
+
+- CSS file not connected properly
+- JavaScript file not connected properly
+- The button ID in HTML and JavaScript must match
+- Putting the script in the wrong place.
+
+# Daily Task
+
+- Create your own simple landing page using only HTML, CSS, and JavaScript
+    Your page must have:
+        One navbar.
+        One hero section.
+        One button.
+        One card or feature section.
+        One JavaScript interaction.
+- After completing it, push the code to GitHub
